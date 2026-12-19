@@ -1,20 +1,21 @@
-"""Write the one reply that ends a heated group chat: Whoever Stops First.
+"""Write the one reply that ends a heated group chat: Data Like Animals.
 
-The mechanism is a secret-favorite race, not a verdict. Premise:
-siblings in a group chat fight for rank, not truth. Assumption:
-curiosity plus favorite status beats being right. Connector: the
-secret reveal is conditioned on stopping within the next 10 seconds.
-Reinterpretation: the argument becomes a race to stop first, and
-stopping itself wins the prize the fight was secretly about.
-Verified 107 bytes, 20 words: inside the 25-word brief and the
-280-char gate, with no trailing newline in the written entry.
+The mechanism is a Wi-Fi password hostage, not a verdict. Premise:
+the group fights over pride while sharing one router. Assumption:
+connectivity beats being right. Connector: the first apology, with
+no spaces, is literally the new password, on a 10-second clock.
+Reinterpretation: a benign violation (the password is held hostage)
+obeying a named alternative norm (an apology unlocks it), so the
+argument becomes a race to apologize first. Verified 118 bytes,
+22 words: inside the 25-word brief and the 280-char gate, with no
+trailing newline in the written entry.
 """
 
 import os
 
 LINE = (
-    "Stop now and I'll tell you who Mom's favorite actually is. "
-    "Hint: it's whoever stops in the next 10 seconds."
+    "I changed the Wi-Fi password to the first apology, no spaces. "
+    "You have 10 seconds before we all use data like animals."
 )
 
 
